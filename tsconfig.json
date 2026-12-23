@@ -14,12 +14,8 @@
 		"target": "ES2022",
 		"module": "preserve",
 		"paths": {
-			"@app/providers": [
-				"./src/providers"
-			],
-			"@app/typography": [
-				"./src/app/shared/components/typography"
-			]
+			"@app/providers": ["./src/providers"],
+			"@app/typography": ["./src/app/shared/components/typography"]
 		}
 	},
 	"angularCompilerOptions": {

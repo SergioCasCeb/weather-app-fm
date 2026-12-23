@@ -2,14 +2,30 @@
 @use "primitives" as *;
 
 html {
-    overflow: hidden;
+	overflow: hidden;
 }
 
 body {
-    min-height: 100vh;
-    min-height: 100dvh;
-    background-color: $background-color;
-    color: $text-color;
-    font-family: $font-family-primary;
-    font-size: $font-size-sm;
+	min-height: 100vh;
+	min-height: 100dvh;
+	max-height: 100vh;
+	max-height: 100dvh;
+	padding: $spacing-200 $spacing-200 $spacing-600 $spacing-200;
+	background-color: $background-color;
+	color: $text-color;
+	font-family: $font-family-primary;
+	font-size: $font-size-sm;
+	overflow-x: hidden;
+}
+
+@media screen and (min-width: 48rem) {
+	body {
+		padding: $spacing-300 $spacing-300 $spacing-1000 $spacing-300;
+	}
+}
+
+@media screen and (min-width: 90rem) {
+	body {
+		padding: $spacing-600 $spacing-1400 $spacing-1000 $spacing-1400;
+	}
 }

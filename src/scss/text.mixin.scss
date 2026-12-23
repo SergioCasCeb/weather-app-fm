@@ -1,66 +1,66 @@
 @use "primitives" as *;
 
 @mixin textPreset1() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-semibold;
-    font-size: $font-size-4xl;
-    font-style: italic;
-    line-height: $font-line-height-md;
-    letter-spacing: $font-letter-spacing-sm;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-semibold;
+	font-size: $font-size-4xl;
+	font-style: italic;
+	line-height: $font-line-height-md;
+	letter-spacing: $font-letter-spacing-sm;
 }
 
 @mixin textPreset2() {
-    font-family: $font-family-secondary;
-    font-weight: $font-weight-bold;
-    font-size: $font-size-3xl;
-    line-height: $font-line-height-lg;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-secondary;
+	font-weight: $font-weight-bold;
+	font-size: $font-size-3xl;
+	line-height: $font-line-height-lg;
+	letter-spacing: $font-letter-spacing-md;
 }
 
 @mixin textPreset3() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-light;
-    font-size: $font-size-2xl;
-    line-height: $font-line-height-md;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-light;
+	font-size: $font-size-2xl;
+	line-height: $font-line-height-md;
+	letter-spacing: $font-letter-spacing-md;
 }
 
 @mixin textPreset4() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-bold;
-    font-size: $font-size-xl;
-    line-height: $font-line-height-lg;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-bold;
+	font-size: $font-size-xl;
+	line-height: $font-line-height-lg;
+	letter-spacing: $font-letter-spacing-md;
 }
 
 @mixin textPreset5() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-semibold;
-    font-size: $font-size-lg;
-    line-height: $font-line-height-lg;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-semibold;
+	font-size: $font-size-lg;
+	line-height: $font-line-height-lg;
+	letter-spacing: $font-letter-spacing-md;
 }
 
 @mixin textPreset6() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-medium;
-    font-size: $font-size-md;
-    line-height: $font-line-height-lg;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-medium;
+	font-size: $font-size-md;
+	line-height: $font-line-height-lg;
+	letter-spacing: $font-letter-spacing-md;
 }
 
 @mixin textPreset7() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-medium;
-    font-size: $font-size-sm;
-    line-height: $font-line-height-lg;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-medium;
+	font-size: $font-size-sm;
+	line-height: $font-line-height-lg;
+	letter-spacing: $font-letter-spacing-md;
 }
 
 @mixin textPreset8() {
-    font-family: $font-family-primary;
-    font-weight: $font-weight-medium;
-    font-size: $font-size-xs;
-    line-height: $font-line-height-lg;
-    letter-spacing: $font-letter-spacing-md;
+	font-family: $font-family-primary;
+	font-weight: $font-weight-medium;
+	font-size: $font-size-xs;
+	line-height: $font-line-height-lg;
+	letter-spacing: $font-letter-spacing-md;
 }

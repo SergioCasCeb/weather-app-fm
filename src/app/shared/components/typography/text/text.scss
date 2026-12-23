@@ -3,38 +3,38 @@
 @use "text.mixin" as *;
 
 :host:not(.multilines) {
-    display: inline-flex;
-    max-width: 100%;
-    overflow: hidden;
+	display: inline-flex;
+	max-width: 100%;
+	overflow: hidden;
 }
 
 p {
-    display: inline-block;
-    color: red;
-    white-space: nowrap;
-    word-wrap: break-word;
-    transition: color $speed-fast $ease-in-out-cubic;
+	display: inline-block;
+	color: red;
+	white-space: nowrap;
+	word-wrap: break-word;
+	transition: color $speed-fast $ease-in-out-cubic;
 
-    &.multilines {
-        white-space: normal;
-        width: 100%;
-    }
+	&.multilines {
+		white-space: normal;
+		width: 100%;
+	}
 
-    &.break-words {
-        word-break: break-all;
-    }
+	&.break-words {
+		word-break: break-all;
+	}
 
-    &:not(.multilines) {
-        max-width: 100%;
-        overflow: hidden;
-        text-overflow: ellipsis;
-    }
+	&:not(.multilines) {
+		max-width: 100%;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
 
-    &.text {
-        &--italic {
-            font-style: italic;
-            overflow: visible;
-            padding-right: 4rem;
-        }
-    }
+	&.text {
+		&--italic {
+			font-style: italic;
+			overflow: visible;
+			padding-right: 4rem;
+		}
+	}
 }
