@@ -6,6 +6,7 @@ import {
   LucideBan,
   LucideCheck,
   LucideLoaderCircle,
+  LucideRefreshCw,
 } from '@lucide/angular';
 
 function provideIcons() {
@@ -16,6 +17,7 @@ function provideIcons() {
     LucideBan,
     LucideCheck,
     LucideLoaderCircle,
+    LucideRefreshCw,
   );
 }
 
