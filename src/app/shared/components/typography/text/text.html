@@ -1,0 +1,7 @@
+<p class="{{ classNames() }}" [class.break-words]="breakWords()" [class.multilines]="multilines()"
+    [class.text--italic]="italic()">
+    @if (text()) { {{ text() }} }
+    @else {
+    <ng-content />
+    }
+</p>

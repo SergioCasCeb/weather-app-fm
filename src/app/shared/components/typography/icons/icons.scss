@@ -1,9 +1,9 @@
-@use "primitive" as *;
+@use "primitives" as *;
 @use "transitions" as *;
 
 svg.icon {
-    width: $size-200;
-    height: $size-200;
+    width: $size-4;
+    height: $size-4;
     stroke-width: 1.75;
     transition: color $speed-fast $ease-in-out-cubic;
 

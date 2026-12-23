@@ -17,6 +17,9 @@
 			"@app/providers": [
 				"./src/providers"
 			],
+			"@app/typography": [
+				"./src/app/shared/components/typography"
+			]
 		}
 	},
 	"angularCompilerOptions": {
